@@ -238,7 +238,7 @@ fxp0 udp 192.168.1.35:2491 (198.51.100.1:60527) -> 198.51.100.33:53   MULTIPLE:S
 
 *fxp0*
 
-表示状态绑定的接口。若状态为[浮动](options.html#state-policy)，则显示 `self`。
+表示状态绑定的接口。若状态为[浮动](options.md#state-policy)，则显示 `self`。
 
 *tcp*
 
