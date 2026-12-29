@@ -4,7 +4,7 @@
 
 选项用于控制 PF 的运作。选项在 `pf.conf` 中通过 `set` 指令指定。
 
-#### **set block-policy** ***option***
+### **set block-policy** ***option***
 
 为指定 `block` 动作的[过滤](filter.md)规则设置默认行为。
 
@@ -13,15 +13,15 @@
 
 注意，单条过滤规则可覆盖默认响应。默认为 `drop`。
 
-#### **set debug** ***option***
+### **set debug** ***option***
 
 设置 pf 的调试级别。可选值包括 `emerg`、`alert`、`crit`、`err`、`warning`、`notice`、`info` 与 `debug`。
 
-#### **set fingerprints** ***file***
+### **set fingerprints** ***file***
 
 设置加载操作系统指纹的文件。供[被动操作系统指纹识别](filter.md#passive-operating-system-fingerprinting)使用。默认为 **/etc/pf.os**。
 
-#### **set limit** ***option value***
+### **set limit** ***option value***
 
 设置 pf 运作的各类限制。这些值的当前设置可用 `pfctl -s memory` 查看。
 
@@ -31,11 +31,11 @@
 - `tables` — 可创建的[表](tables.md)数量上限。默认为 1000。
 - `table-entries` — 所有表中可存储地址总数的上限。默认为 200000。若系统物理内存少于 100MB，默认设为 100000。
 
-#### **set loginterface** ***interface***
+### **set loginterface** ***interface***
 
 设置 PF 应为其采集统计信息（如进出字节数、放行/阻断的数据包数）的接口。一次只能为*一个*接口采集统计信息。注意，`match`、`bad-offset` 等计数器与状态表计数器不论是否设置 `loginterface` 都会记录。要关闭此选项，设为 `none`。默认为 `none`。
 
-#### **set optimization** ***option***
+### **set optimization** ***option***
 
 针对以下网络环境之一优化 PF：
 
@@ -46,7 +46,7 @@
 
 默认为 `normal`。
 
-#### **set ruleset-optimization** ***option***
+### **set ruleset-optimization** ***option***
 
 控制 PF 规则集优化器的运作。
 
@@ -60,11 +60,11 @@
 
 自 OpenBSD 4.2 起，默认为 `basic`。更完整的描述请见 [pf.conf](https://man.openbsdhandbook.com/pf.conf.5/)。
 
-#### **set skip on** ***interface***
+### **set skip on** ***interface***
 
 在 *interface* 上跳过*所有* PF 处理。这在不需要过滤、规范化、排队等的环回接口上很有用。此选项可多次使用。默认未设置。
 
-#### **set state-policy** ***option***
+### **set state-policy** ***option***
 
 设置 PF 保持状态时的行为。此行为可按规则覆盖。见[保持状态](filter.md#keeping-state)。
 
@@ -73,7 +73,7 @@
 
 默认为 `floating`。
 
-#### **set timeout** ***option value***
+### **set timeout** ***option value***
 
 设置各类超时（以秒计）。
 
